@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   VARPL | Pharmaceutical &amp; Drugs Testing Laboratory
+  </title>
+  <!-- Font Awesome 6 (Free) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+  <!-- Google Fonts: Inter & Roboto Slab -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Roboto+Slab:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="./Assets/Style.css">
+ </head>
+ <body>
+  
+  <nav class="navbar">
+   <div class="container">
+    <div class="logo">
+     <div class="logo-icon">
+      <i class="fas fa-flask">
+      </i>
+     </div>
+     <div class="logo-text">
+      <h1>
+       Vorick Analytical Research Pvt. Ltd.
+      </h1>
+      <span>
+       Pharma &amp; Drugs Testing
+      </span>
+     </div>
+    </div>
+    <button aria-controls="navLinks" aria-expanded="false" aria-label="Toggle Menu" class="menu-toggle" id="menuToggle">
+     <i class="fas fa-bars">
+     </i>
+    </button>
+    <ul class="nav-links" id="navLinks">
+     <li>
+      <a  href="#home">
+       Home
+      </a>
+     </li>
+     
+      <li class="dropdown">
+    <a href="#tests">Tests</a>
+
+    <ul class="dropdown-menu">
+        <li><a href="HPLC.html">HPLC</a></li>
+        <li><a href="#ayush">AYUSH Testing</a></li>
+        <li><a href="#microbiology">Microbiology Testing</a></li>
+        <li><a href="#other-tests">Other Testing Services</a></li>
+    </ul>
+</li>
+      <a href="#ayush">
+       AYUSH
+      </a>
+     </li>
+     <li>
+      <a href="#why-us">
+       Why Us
+      </a>
+     </li>
+     <li>
+      <a href="Contact-us.html">
+       Contact
+      </a>
+     </li>
+    </ul>
+    <ul>
+      <a class="btn btn-primary" href="#contact" style="padding: 8px 20px;">
+       Request Quote
+      </a>
+     </ul>
+   </div>
+  </nav>
+  
+  <section class="hero" id="home">
+   <div class="container">
+    <div class="hero-content">
+     <div class="hero-badges">
+      <span class="badge">
+       <i class="fas fa-check-circle">
+       </i>
+       NABL Accredited
+      </span>
+      <span class="badge">
+       <i class="fas fa-check-circle">
+       </i>
+       AYUSH Approved
+      </span>
+      <span class="badge">
+       <i class="fas fa-check-circle">
+       </i>
+       ISO/IEC 17025:2017
+      </span>
+     </div>
+     <h1>
+      Precision Testing for
+      <span>
+       Pharmaceuticals
+      </span>
+      &amp;
+      <span>
+       AYUSH
+      </span>
+      Products
+     </h1>
+     <p>
+      Comprehensive Analytical, microbiological, and phytochemical testing services. Trusted by manufacturers, regulators, and exporters across India for identity, purity, quality, and strength verification.
+     </p>
+     <div class="hero-badges">
+      <a class="btn btn-primary" href="#contact">
+       <i class="fas fa-file-alt">
+       </i>
+       Request a Quote
+      </a>
+      <a class="btn btn-outline" href="#services" style="border-color: rgba(255,255,255,0.5); color: #fff;">
+       <i class="fas fa-search">
+       </i>
+       View Test Catalog
+      </a>
+     </div>
+     <div class="hero-stats">
+      <p class="hero-note">
+       Testing requirements are discussed and confirmed for each product before work begins.
+      </p>
+     </div>
+    </div>
+    <div class="hero-card">
+     <h3>
+      <i class="fas fa-clipboard-check">
+      </i>
+      Regulatory Compliance
+     </h3>
+     <ul>
+      <li>
+       <i class="fas fa-check">
+       </i>
+       Drugs &amp; Cosmetics Act, 1940
+      </li>
+      <li>
+       <i class="fas fa-check">
+       </i>
+       Rules 160A&ndash;160J (AYUSH)
+      </li>
+      <li>
+       <i class="fas fa-check">
+       </i>
+       Schedule T &amp; M-I GMP
+      </li>
+      <li>
+       <i class="fas fa-check">
+       </i>
+       PCIM&amp;H Pharmacopoeial Standards
+      </li>
+      <li>
+       <i class="fas fa-check">
+       </i>
+       ISO/IEC 17025:2017
+      </li>
+      <li>
+       <i class="fas fa-check">
+       </i>
+       WHO Guidelines for Heavy Metals
+      </li>
+     </ul>
+    </div>
+   </div>
+  </section>
+  <!-- Accreditation Strip -->
+  <div class="accreditation-strip">
+   <div class="container">
+    <div class="acc-item">
+     <i class="fas fa-award">
+     </i>
+     <span>
+      NABL Accredited
+     </span>
+    </div>
+    <div class="acc-item">
+     <i class="fas fa-leaf">
+     </i>
+     <span>
+      Ministry of AYUSH Approved
+     </span>
+    </div>
+    <div class="acc-item">
+     <i class="fas fa-globe">
+     </i>
+     <span>
+      ISO/IEC 17025:2017
+     </span>
+    </div>
+    <div class="acc-item">
+     <i class="fas fa-shield-alt">
+     </i>
+     <span>
+      WHO-GMP Compliant
+     </span>
+    </div>
+   </div>
+  </div>
+  <!-- Services / Test Catalog -->
+  <section id="services">
+   <div class="container">
+    <div class="section-header">
+     <h2>
+      Comprehensive Testing Services
+     </h2>
+     <p>
+      From raw material identification to finished product release, we offer a full spectrum of Analytical services for pharmaceutical and AYUSH products.
+     </p>
+     <div class="underline">
+     </div>
+    </div>
+    <div class="services-grid">
+     <div class="service-card">
+      <div class="service-icon">
+       <i class="fas fa-microscope">
+       </i>
+      </div>
+      <h3>
+       Physicochemical Analysis
+      </h3>
+      <p>
+       Identity, purity, and strength verification as per pharmacopoeial standards.
+      </p>
+      <ul>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        pH, Density, Refractive Index
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Loss on Drying, Water Content
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Sulphated Ash, Acid Value
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Dissolution &amp; Disintegration
+       </li>
+      </ul>
+     </div>
+     <div class="service-card">
+      <div class="service-icon">
+       <i class="fas fa-vials">
+       </i>
+      </div>
+      <h3>
+       Chromatographic Assays
+      </h3>
+      <p>
+       Advanced separation and quantification using HPLC, GC, and TLC.
+      </p>
+      <ul>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        HPLC (UV-Vis, RI Detection)
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        GC-HS-FID, GC-MS
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        LC-MS/MS
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        TLC &amp; HPTLC
+       </li>
+      </ul>
+     </div>
+     <div class="service-card">
+      <div class="service-icon">
+       <i class="fas fa-bacteria">
+       </i>
+      </div>
+      <h3>
+       Microbiological Testing
+      </h3>
+      <p>
+       Sterility, endotoxin, and microbial limit tests for pharmaceutical safety.
+      </p>
+      <ul>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Sterility Test
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Bacterial Endotoxin (LAL)
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Microbial Assay
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Growth Promotion Test
+       </li>
+      </ul>
+     </div>
+     <div class="service-card">
+      <div class="service-icon">
+       <i class="fas fa-atom">
+       </i>
+      </div>
+      <h3>
+       Heavy Metals &amp; Elemental Impurities
+      </h3>
+      <p>
+       Detection of toxic metals as per WHO and pharmacopoeial limits.
+      </p>
+      <ul>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Lead, Cadmium, Arsenic
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Mercury, Copper
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        ICP-OES / ICP-MS
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        AAS Analysis
+       </li>
+      </ul>
+     </div>
+     <div class="service-card">
+      <div class="service-icon">
+       <i class="fas fa-leaf">
+       </i>
+      </div>
+      <h3>
+       AYUSH Phytochemical Testing
+      </h3>
+      <p>
+       Specialized testing for Ayurvedic, Siddha, Unani, and Homeopathic drugs.
+      </p>
+      <ul>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Total Phenolics &amp; Tannins
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Alkaloid Estimation
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Foreign Matter Determination
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Extractives &amp; Ash Values
+       </li>
+      </ul>
+     </div>
+     <div class="service-card">
+      <div class="service-icon">
+       <i class="fas fa-thermometer-half">
+       </i>
+      </div>
+      <h3>
+       Stability Testing
+      </h3>
+      <p>
+       ICH-compliant stability studies for shelf-life determination.
+      </p>
+      <ul>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Accelerated Stability
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Long-Term Stability
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Zone IVb Conditions
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Real-Time Monitoring
+       </li>
+      </ul>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section class="sticky-split" id="about">
+   <div class="sticky-split__grid">
+
+    <div class="sticky-image">
+     <img alt="Analytical testing laboratory &mdash; scientist at work" src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+     <div class="sticky-image__caption">
+      <h3>
+       Science-Driven Testing
+      </h3>
+      <p>
+       For a safer, healthier future.
+      </p>
+     </div>
+    </div>
+
+    <div class="sticky-text">
+     <div class="sticky-text__block is-visible">
+      <h2>
+       Your Trusted Partner in Quality &amp; Compliance
+      </h2>
+      <p>
+       Vorick Analytical Research Pvt. Ltd. provides Analytical testing support for pharmaceutical and AYUSH products. Our work focuses on helping manufacturers assess product identity, purity, quality and strength through suitable laboratory methods.
+      </p>
+     </div>
+     <div class="sticky-text__block">
+      <h2>
+       Our Vision
+      </h2>
+      <p>
+       To continue being India's most trusted Analytical laboratory, setting new
+                    benchmarks in scientific excellence, technological innovation, and regulatory
+                    compliance &mdash; ensuring public safety and industry growth.
+      </p>
+     </div>
+     <div class="sticky-text__block">
+      <h2>
+       Our Mission
+      </h2>
+      <p>
+       To deliver precise, reliable, and timely Analytical solutions as a
+                    NABL-accredited Analytical testing lab, ensuring regulatory compliance,
+                    safety, and sustainability while upholding the highest quality standards
+                    in the industry.
+      </p>
+      <ul>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        NABL-accredited (ISO/IEC 17025:2017)
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Ministry of AYUSH approved
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        WHO-GMP compliant protocols
+       </li>
+      </ul>
+     </div>
+     <div class="sticky-text__block">
+      <h2>
+       Areas of Focus
+      </h2>
+      <p>
+       Our Analytical testing laboratory serves multiple industries with the same
+                    rigorous methodology and turnaround discipline.
+      </p>
+      <ul>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Pharmaceuticals &amp; Drugs
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        AYUSH (Ayurveda, Siddha, Unani, Homoeopathy)
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Food &amp; Cosmetics
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Environmental Sciences
+       </li>
+      </ul>
+     </div>
+          <div class="sticky-text__block">
+      <h2>
+       Our Vision
+      </h2>
+      <p>
+       To continue being India's most trusted Analytical laboratory, setting new
+                    benchmarks in scientific excellence, technological innovation, and regulatory
+                    compliance &mdash; ensuring public safety and industry growth.
+      </p>
+     </div>
+     <div class="sticky-text__block">
+      <h2>
+       Our Mission
+      </h2>
+      <p>
+       To deliver precise, reliable, and timely Analytical solutions as a
+                    NABL-accredited Analytical testing lab, ensuring regulatory compliance,
+                    safety, and sustainability while upholding the highest quality standards
+                    in the industry.
+      </p>
+      <ul>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        NABL-accredited (ISO/IEC 17025:2017)
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        Ministry of AYUSH approved
+       </li>
+       <li>
+        <i class="fas fa-check">
+        </i>
+        WHO-GMP compliant protocols
+       </li>
+      </ul>
+     </div>
+
+    </div>
+   </div>
+  </section>
+  
+  <section class="ayush-section" id="ayush">
+   <div class="container">
+    <div class="ayush-grid">
+     <div class="ayush-content">
+      <h2>
+       Presented in IPC(Indian Pharmacopoeia Commission)
+      </h2>
+      <div class="slideshow-container">
+
+<div class="mySlides fade">
+  <div class="numbertext">1 / 3</div>
+  <img src="./Assets/Images/IPC(1).png" >
+  
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">2 / 3</div>
+  <img src="./Assets/Images/IPC(2).png">
+  
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">3 / 3</div>
+  <img src="./Assets/Images/IPC(3).png">
+  
+</div>
+
+</div>
+<br>
+
+<div style="text-align:center">
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+</div>
+</div>
+     <div class="ayush-highlight">
+      
+      <h4>
+       <i class="fas fa-file-contract">
+       </i>
+       Regulatory Context
+      </h4>
+      <p>
+       The Drugs and Cosmetics Act, 1940 and the Drugs Rules, 1945 set out quality requirements for ASU&amp;H medicines. PCIM&amp;H publishes relevant pharmacopoeial standards and specifications. Testing should be carried out against the applicable standard for each product.The Drugs and Cosmetics Act, 1940 and the Drugs Rules, 1945 set out quality requirements for ASU&amp;H medicines. PCIM&amp;H publishes relevant pharmacopoeial standards and specifications. Testing should be carried out against the applicable standard for each product.
+      </p>
+     </div>
+    
+   </div>
+  </section>
+  <section class="why-us" id="why-us">
+   <div class="container">
+    <div class="section-header">
+     <h2>
+      Why Work With Vorick Analytical Research Pvt. Ltd.?
+     </h2>
+     <p>
+      Clear communication and testing planned around the product, method and applicable requirements.
+     </p>
+     <div class="underline">
+     </div>
+    </div>
+    <div class="why-grid">
+     <article class="why-card">
+      <i aria-hidden="true" class="fas fa-flask">
+      </i>
+      <h4>
+       Suitable Test Methods
+      </h4>
+      <p>
+       Testing is selected according to the product and the relevant specification.
+      </p>
+     </article>
+     <article class="why-card">
+      <i aria-hidden="true" class="fas fa-clipboard-check">
+      </i>
+      <h4>
+       Documented Results
+      </h4>
+      <p>
+       Test findings are presented clearly for review and quality records.
+      </p>
+     </article>
+     <article class="why-card">
+      <i aria-hidden="true" class="fas fa-comments">
+      </i>
+      <h4>
+       Direct Communication
+      </h4>
+      <p>
+       Discuss sample requirements, scope and timelines before sending materials.
+      </p>
+     </article>
+     <article class="why-card">
+      <i aria-hidden="true" class="fas fa-leaf">
+      </i>
+      <h4>
+       Pharma &amp; AYUSH Focus
+      </h4>
+      <p>
+       Support for conventional pharmaceutical products and traditional medicine categories.
+      </p>
+     </article>
+    </div>
+   </div>
+  </section>
+  <section id="process">
+   <div class="container">
+    <div class="section-header">
+     <h2>
+      How the Testing Process Works
+     </h2>
+     <p>
+      Start with a conversation about your product and the tests you need.
+     </p>
+     <div class="underline">
+     </div>
+    </div>
+    <div class="process-steps">
+     <article class="step">
+      <div class="step-number">
+       1
+      </div>
+      <h4>
+       Share Your Requirement
+      </h4>
+      <p>
+       Tell us about the product, sample and tests you are looking for.
+      </p>
+     </article>
+     <article class="step">
+      <div class="step-number">
+       2
+      </div>
+      <h4>
+       Confirm the Scope
+      </h4>
+      <p>
+       Discuss the applicable method, sample quantity, charges and expected timeline.
+      </p>
+     </article>
+     <article class="step">
+      <div class="step-number">
+       3
+      </div>
+      <h4>
+       Submit the Sample
+      </h4>
+      <p>
+       Send the sample after the laboratory confirms the submission details.
+      </p>
+     </article>
+     <article class="step">
+      <div class="step-number">
+       4
+      </div>
+      <h4>
+       Receive the Report
+      </h4>
+      <p>
+       Results are shared after the agreed testing and review process is complete.
+      </p>
+     </article>
+    </div>
+   </div>
+  </section>
+
+  <section class="team-section">
+    <div class="team-header">
+      <h2>Meet Our Faces</h2>
+      <p>The people behind our work, dedicated to building great products and solving real problems.</p>
+    </div>
+
+    <div class="team-grid">
+      <div class="member-card">
+        <img src="./Assets/Images/Lehar.jpg" alt="Jagat Singh" class="member-photo" />
+        <h3 class="member-name">Jagat Singh</h3>
+        <p class="member-role">Director </p>
+        <p class="member-bio">Leads Future Vision For the Organisation </p>
+      </div>
+
+      <div class="member-card">
+        <img src="./Assets/Images/Lehar.jpg" alt="Lehar Choudhary" class="member-photo" />
+        <h3 class="member-name">Lehar Choudhary</h3>
+        <p class="member-role">Accounts Head </p>
+        <p class="member-bio">Leads Future Vision For the Organisation </p>
+      </div>
+
+      <div class="member-card">
+        <img src="./Assets/Images/Akash.png" alt="Akash Ujjawal" class="member-photo" />
+        <h3 class="member-name">Akash Ujjawal </h3>
+        <p class="member-role">Laboratory In-charge</p>
+        <p class="member-bio">Architects scalable web systems and mentors the development team.</p>
+      </div>
+
+      <div class="member-card">
+        <img src="./Assets/Images/Lehar.jpg" alt="Harpreet Kaur " class="member-photo" />
+        <h3 class="member-name">Harpreet Kaur </h3>
+        <p class="member-role">Person In-charge</p>
+        <p class="member-bio">Insuring the accuracy for every analytical </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section" id="contact">
+   <div class="container cta-grid">
+    <div class="cta-content">
+     <h2>
+      Need a Test for Your Product?
+     </h2>
+     <p>
+      Share a few details about your sample and the testing you require. The laboratory can then confirm whether the requested work is within scope.
+     </p>
+     <a class="btn btn-outline" href="mailto:Voriklab@gmail.com?subject=Testing%20enquiry" style="border-color:#fff;color:#fff">
+      Email the Laboratory
+     </a>
+    </div>
+    <div class="cta-form">
+     <h3>
+      Send an Enquiry
+     </h3>
+     <p style="color:var(--text-muted);margin-bottom:18px">
+      Use the email link below to tell us about your sample and requirements.
+     </p>
+     <a class="btn btn-primary" href="mailto:Voriklab@gmail.com?subject=Testing%20enquiry&amp;body=Product%20name%3A%0ATest%20required%3A%0ASample%20details%3A%0AYour%20name%20and%20contact%3A">
+      Prepare Email Enquiry
+     </a>
+    </div>
+   </div>
+  </section>
+  <footer>
+   <div class="container">
+    <div class="footer-grid">
+     <div class="footer-col">
+      <h4>
+       Vorick Analytical Research Pvt. Ltd.
+      </h4>
+      <p>
+       Analytical testing information and enquiry support for pharmaceutical and AYUSH products.
+      </p>
+     </div>
+     <div class="footer-col">
+      <h4>
+       Explore
+      </h4>
+      <ul>
+       <li>
+        <a href="#home">
+         Home
+        </a>
+       </li>
+       <li>
+        <a href="#services">
+         Testing Services
+        </a>
+       </li>
+       <li>
+        <a href="#about">
+         About
+        </a>
+       </li>
+       <li>
+        <a href="#ayush">
+         AYUSH Testing
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div class="footer-col">
+      <h4>
+       Information
+      </h4>
+      <ul>
+       <li>
+        <a href="#process">
+         Testing Process
+        </a>
+       </li>
+       <li>
+        <a href="#why-us">
+         Why Choose Us
+        </a>
+       </li>
+       <li>
+        <a href="#contact">
+         Contact
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div class="footer-col">
+      <h4>
+       Contact
+      </h4>
+      <ul class="footer-contact">
+       <li>
+        <i aria-hidden="true" class="fas fa-envelope">
+        </i>
+        <a href="mailto:Voriklab@gmail.com">
+         Voriklab@gmail.com
+        </a>
+       </li>
+       <li>
+        <i aria-hidden="true" class="fas fa-phone">
+        </i>
+        <span>
+         +91-9311774408
+        </span>
+       </li>
+       <li>
+        <a href="Contact-us.html">
+                <span>
+        carrer
+        </span></a>
+       </li>
+      </ul>
+     </div>
+    </div>
+    <div class="footer-bottom">
+     <span>
+      &copy;
+      <span id="currentYear">
+       2026
+      </span>
+      Vorick Analytical Research Pvt. Ltd. All rights reserved
+     </span>
+     <span>
+      Website information should be checked before publication.
+     </span>
+    </div>
+   </div>
+  </footer>
+  <script src="./Assets/Script.js"></script>
+ </body>
+</html>
+
